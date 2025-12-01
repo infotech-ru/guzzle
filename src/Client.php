@@ -1,14 +1,14 @@
 <?php
-namespace GuzzleHttp;
+namespace GuzzleHttp5;
 
-use GuzzleHttp\Event\HasEmitterTrait;
-use GuzzleHttp\Message\MessageFactory;
-use GuzzleHttp\Message\MessageFactoryInterface;
-use GuzzleHttp\Message\RequestInterface;
-use GuzzleHttp\Message\FutureResponse;
+use GuzzleHttp5\Event\HasEmitterTrait;
+use GuzzleHttp5\Message\MessageFactory;
+use GuzzleHttp5\Message\MessageFactoryInterface;
+use GuzzleHttp5\Message\RequestInterface;
+use GuzzleHttp5\Message\FutureResponse;
 use GuzzleHttp\Ring\Core;
 use GuzzleHttp\Ring\Future\FutureInterface;
-use GuzzleHttp\Exception\RequestException;
+use GuzzleHttp5\Exception\RequestException;
 use React\Promise\FulfilledPromise;
 use React\Promise\RejectedPromise;
 
@@ -345,7 +345,7 @@ class Client implements ClientInterface
     }
 
     /**
-     * @deprecated Use GuzzleHttp\Utils::getDefaultHandler
+     * @deprecated use GuzzleHttp5\Utils::getDefaultHandler
      */
     public static function getDefaultHandler()
     {
@@ -353,7 +353,7 @@ class Client implements ClientInterface
     }
 
     /**
-     * @deprecated Use GuzzleHttp\Utils::getDefaultUserAgent
+     * @deprecated use GuzzleHttp5\Utils::getDefaultUserAgent
      */
     public static function getDefaultUserAgent()
     {

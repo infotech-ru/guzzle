@@ -1,5 +1,5 @@
 <?php
-namespace GuzzleHttp\Message;
+namespace GuzzleHttp5\Message;
 
 /**
  * Applies headers to a request.

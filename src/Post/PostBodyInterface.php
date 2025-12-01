@@ -1,7 +1,7 @@
 <?php
-namespace GuzzleHttp\Post;
+namespace GuzzleHttp5\Post;
 
-use GuzzleHttp\Message\AppliesHeadersInterface;
+use GuzzleHttp5\Message\AppliesHeadersInterface;
 use GuzzleHttp\Stream\StreamInterface;
 
 /**

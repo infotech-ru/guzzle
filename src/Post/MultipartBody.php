@@ -1,5 +1,5 @@
 <?php
-namespace GuzzleHttp\Post;
+namespace GuzzleHttp5\Post;
 
 use GuzzleHttp\Stream\AppendStream;
 use GuzzleHttp\Stream\Stream;

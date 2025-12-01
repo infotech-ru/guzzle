@@ -1,13 +1,13 @@
 <?php
-namespace GuzzleHttp;
+namespace GuzzleHttp5;
 
-use GuzzleHttp\Message\MessageFactoryInterface;
-use GuzzleHttp\Message\RequestInterface;
-use GuzzleHttp\Event\ProgressEvent;
-use GuzzleHttp\Message\Request;
+use GuzzleHttp5\Message\MessageFactoryInterface;
+use GuzzleHttp5\Message\RequestInterface;
+use GuzzleHttp5\Event\ProgressEvent;
+use GuzzleHttp5\Message\Request;
 use GuzzleHttp\Ring\Core;
 use GuzzleHttp\Stream\Stream;
-use GuzzleHttp\Exception\RequestException;
+use GuzzleHttp5\Exception\RequestException;
 
 /**
  * Provides the bridge between Guzzle requests and responses and Guzzle Ring.

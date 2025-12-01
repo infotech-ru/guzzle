@@ -1,14 +1,14 @@
 <?php
-namespace GuzzleHttp;
+namespace GuzzleHttp5;
 
-use GuzzleHttp\Event\BeforeEvent;
-use GuzzleHttp\Event\RequestEvents;
-use GuzzleHttp\Message\RequestInterface;
-use GuzzleHttp\Message\ResponseInterface;
+use GuzzleHttp5\Event\BeforeEvent;
+use GuzzleHttp5\Event\RequestEvents;
+use GuzzleHttp5\Message\RequestInterface;
+use GuzzleHttp5\Message\ResponseInterface;
 use GuzzleHttp\Ring\Core;
 use GuzzleHttp\Ring\Future\FutureInterface;
-use GuzzleHttp\Event\ListenerAttacherTrait;
-use GuzzleHttp\Event\EndEvent;
+use GuzzleHttp5\Event\ListenerAttacherTrait;
+use GuzzleHttp5\Event\EndEvent;
 use React\Promise\Deferred;
 use React\Promise\FulfilledPromise;
 use React\Promise\PromiseInterface;

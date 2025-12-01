@@ -1,10 +1,10 @@
 <?php
-namespace GuzzleHttp;
+namespace GuzzleHttp5;
 
-use GuzzleHttp\Event\HasEmitterInterface;
-use GuzzleHttp\Exception\RequestException;
-use GuzzleHttp\Message\RequestInterface;
-use GuzzleHttp\Message\ResponseInterface;
+use GuzzleHttp5\Event\HasEmitterInterface;
+use GuzzleHttp5\Exception\RequestException;
+use GuzzleHttp5\Message\RequestInterface;
+use GuzzleHttp5\Message\ResponseInterface;
 
 /**
  * Client interface for sending HTTP requests

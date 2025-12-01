@@ -1,5 +1,5 @@
 <?php
-namespace GuzzleHttp\Message;
+namespace GuzzleHttp5\Message;
 
 use GuzzleHttp\Ring\Future\MagicFutureTrait;
 use GuzzleHttp\Ring\Future\FutureInterface;
